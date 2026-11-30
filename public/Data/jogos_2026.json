@@ -437,11 +437,13 @@
     "plataforma": "R36",
     "inicio": "30/10/2026",
     "termino": "0",
-    "situacao": "0",
+    "situacao": "pausado",
     "Horas De Jogo": "0",
     "dificuldade": "0",
     "replay": "Não",
-    "nota": "☆☆☆☆☆"
+    "nota": "☆☆☆☆☆",
+    "Motivo": "esmprestei o R36",
+    "Plano de ação": "pretendo a voltar a jogar"
   },
   {
     "nome": "Phantom Blade Zero",
